@@ -1,5 +1,7 @@
 Integration: [OCPP](https://github.com/lbbrhzn/ocpp)
 
+How to configure the [CTEK charger](https://github.com/jonasbkarlsson/ocpp/wiki/CTEK-Chargestorm-Connected-2). (This description is a bit outdated. With the latest version of the CTEK software, configuration can be done with a web browers, without connecting to the charger with a USB cable. And the latest version of the OCPP integration can automatically detect which measurement the charger supports.)
+
 NOTE 1: Don't configure the `Charger control switch` for the EV Smart Charging integration.
 
 NOTE 2: Replace `XXXXXX` with your OCPP charger name.
