@@ -45,6 +45,7 @@ action:
 mode: single
 ```
 ## Automation to inform the integration that the EV is connected to the charger
+The below example has been tested with firmware version R3.11.20
 ```
 alias: EV Smart Charging - EV connected
 description: ""
