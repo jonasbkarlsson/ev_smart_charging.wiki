@@ -6,7 +6,6 @@ Integration: MQTT
     data:
       topic: go-eCharger/your_go-e_serial/frc/set
       payload: "2"
-      qos: "0"
       retain: true
     enabled: true
 ```
@@ -16,7 +15,6 @@ Integration: MQTT
     data:
       topic: go-eCharger/your_go-e_serial/frc/set
       payload: "1"
-      qos: "0"
   - delay:
       hours: 0
       minutes: 0
@@ -26,7 +24,6 @@ Integration: MQTT
     data:
       topic: go-eCharger/your_go-e_serial/frc/set
       payload: "0"
-      qos: "0"
       retain: true
 ```
 ## Automation to inform the integration that the EV is connected to the charger
