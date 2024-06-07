@@ -56,4 +56,4 @@ The `price` element in the `time/price dictionary` shall be a `float` object.
 
 The current version of this integration only supports one price value per hour. Future versions will support one price value per 15 minutes.
 
-OPEN ISSUE: To what degree is it needed to require the elements of `prices_today` and `prices_tomorrow` to actually be today or tomorrow in local time? It should be ok if `prices_today` contains some prices from yesterday or for tomorrow, and it should be ok if `prices_tomorrow` contains some prices from today or for the day after tomorrow.
+OPEN ISSUE: To what degree is it needed to require the elements of `prices_today` and `prices_tomorrow` to only include elements corresponding to today or tomorrow in local time? It should be ok if `prices_today` contains some prices from yesterday or for tomorrow, and it should be ok if `prices_tomorrow` contains some prices from today or for the day after tomorrow.
