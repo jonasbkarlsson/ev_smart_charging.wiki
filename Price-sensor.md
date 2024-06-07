@@ -1,0 +1,1 @@
+Definition of Price sensor
