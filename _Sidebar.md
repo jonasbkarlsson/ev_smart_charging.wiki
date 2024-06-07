@@ -3,3 +3,4 @@
     * [CTEK Chargestorm Connected 2 using OCPP](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/CTEK-Chargestorm-Connected-2-using-OCPP-integration)
     * [Easee](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Easee)
     * [Go-E Gemini](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Go%E2%80%90E-Gemini)
+  * [Price sensor](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Price-sensor)
