@@ -52,3 +52,5 @@ The `time` element in the `time/price dictionary` shall be a `datetime` object o
 
 The `price` element in the `time/price dictionary` shall be a `float` object.
 
+The current version of this integration only supports one price value per hour. Future versions will support one price value per 15 minutes.
+
