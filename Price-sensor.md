@@ -48,7 +48,7 @@ template:
 
 `prices_tomorrow` shall be an `array` of `time/price dictionary` or `None` if there is no valid prices tomorrow. An array with 12 or fewer elements is considered to be invalid. The elements in the array shall be sorted by time, with the earliest element first.
 
-The last element in the `prices_today` array shall have a time that is earlier than the time for the first element in the `prices_tomorrow` array.
+The last element in the `prices_today` array shall have a time that is earlier than the time of the first element in the `prices_tomorrow` array.
 
 The `time` element in the `time/price dictionary` shall be a `datetime` object or a `str` object, and shall represent the local time and include time zone information.
 
