@@ -1,4 +1,4 @@
-To use the EPEX Spot integration, the following template sensor can be used to create the price input. 
+To use the [EPEX Spot](https://github.com/mampfes/ha_epex_spot)  integration, the following template sensor can be used to create the price input. 
 
 ```
 template:
