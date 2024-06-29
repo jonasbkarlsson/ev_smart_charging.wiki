@@ -3,44 +3,28 @@ To use the [EPEX Spot](https://github.com/mampfes/ha_epex_spot)  integration, th
 ```
 template:
   - sensor:
-      - name: "epex_spot_transformed"
-        state: >-
-            {{ states('sensor.epex_spot_data_net_price') | float }}
+      - name: "Epex Spot Transformed"
+        unit_of_measurement: "€/kWh"
+        unique_id: epex_spot_transformed
+        state: "{{ states('sensor.epex_spot_data_net_price') }}"
+        availability: "{{ 'sensor.epex_spot_data_net_price' | has_value }}"
         attributes:
-            prices_today: >-
-                {%- set hours_list = (state_attr('sensor.epex_spot_data_net_price', 'data') | sort(attribute='start_time',reverse=false)) %}
-                {%- set today = namespace(items=[]) -%}
-                {%- set tomorrow = namespace(items=[]) -%}
-                {%- for r in hours_list -%}
-                  {% set item = {"time": as_timestamp(r.start_time) | timestamp_local, "price": r.price_ct_per_kwh} %}
-                  {% set item_day = as_datetime(as_timestamp(r.start_time) | timestamp_local).strftime("%d") | int %}
-                  {% set day_today = now().day %}
-                  {% set day_tomorrow = (now().date() + timedelta(days=1)).strftime("%d") | int %}
-
-                  {% if item_day == day_tomorrow -%}
-                    {% set tomorrow.items = tomorrow.items + [item]  %}
-                  {% endif -%}
-                  {% if item_day == day_today -%}
-                    {% set today.items = today.items + [item]  %}
-                  {% endif -%}
+            prices_today: >
+                {%- set forecast_data = state_attr('sensor.epex_spot_data_net_price', 'data') %}
+                {%- set time_key = 'start_time' %}
+                {%- set price_key = 'price_ct_per_kwh' %}
+                {%- set ns = namespace(data=[]) %}
+                {%- for i in forecast_data | default([], true) if as_local(as_datetime(i[time_key])).date() == now().date() %}
+                  {%- set ns.data = ns.data + [dict(time = as_local(as_datetime(i[time_key])).isoformat(), price = i[price_key])] %}
                 {%- endfor %}
-                {{ today.items }}
-            prices_tomorrow: >-
-                {%- set hours_list = (state_attr('sensor.epex_spot_data_net_price', 'data') | sort(attribute='start_time',reverse=false)) %}
-                {%- set today = namespace(items=[]) -%}
-                {%- set tomorrow = namespace(items=[]) -%}
-                {%- for r in hours_list -%}
-                  {% set item = {"time": as_timestamp(r.start_time) | timestamp_local, "price": r.price_ct_per_kwh} %}
-                  {% set item_day = as_datetime(as_timestamp(r.start_time) | timestamp_local).strftime("%d") | int %}
-                  {% set day_today = now().day %}
-                  {% set day_tomorrow = (now().date() + timedelta(days=1)).strftime("%d") | int %}
-
-                  {% if item_day == day_tomorrow -%}
-                    {% set tomorrow.items = tomorrow.items + [item]  %}
-                  {% endif -%}
-                  {% if item_day == day_today -%}
-                    {% set today.items = today.items + [item]  %}
-                  {% endif -%}
+                {{ ns.data }}
+            prices_tomorrow: >
+                {%- set forecast_data = state_attr('sensor.epex_spot_data_net_price', 'data') %}
+                {%- set time_key = 'start_time' %}
+                {%- set price_key = 'price_ct_per_kwh' %}
+                {%- set ns = namespace(data=[]) %}
+                {%- for i in forecast_data | default([], true) if as_local(as_datetime(i[time_key])).date() == (now()+timedelta(days=1)).date() %}
+                  {%- set ns.data = ns.data + [dict(time = as_local(as_datetime(i[time_key])).isoformat(), price = i[price_key])] %}
                 {%- endfor %}
-                {{ tomorrow.items }}
+                {{ ns.data }}
 ```
