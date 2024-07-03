@@ -3,9 +3,9 @@ To use the [EPEX Spot](https://github.com/mampfes/ha_epex_spot)  integration, th
 ```
 template:
   - sensor:
-      - name: "Epex Spot Transformed"
+      - name: "Epex Spot template price sensor"
+        unique_id: epex_spot_template_price_sensor
         unit_of_measurement: "€/kWh"
-        unique_id: epex_spot_transformed
         state: "{{ states('sensor.epex_spot_data_net_price') }}"
         availability: "{{ 'sensor.epex_spot_data_net_price' | has_value }}"
         attributes:
