@@ -5,5 +5,6 @@
     * [Go-E Gemini](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Go%E2%80%90E-Gemini)
   * [Price sensor](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Price-sensor)
     * [EPEX Spot](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EPEX-Spot-price-template-sensor)
+    * [Nordpool](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool)
     * [Zonneplan](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Zonneplan)
 
