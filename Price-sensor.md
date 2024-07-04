@@ -55,3 +55,5 @@ The `time` element in the `time/price dictionary` shall be a `str` object, and s
 The `price` element in the `time/price dictionary` shall be a `float` object.
 
 The current version of this integration only supports one price value per hour. Future versions will also support one price value per 15 minutes.
+
+Also, it is highly recommented to set the configuration variables `unique_id`, `unit_of_measurement`, `availability`, see [this example](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EPEX-Spot-price-template-sensor).
