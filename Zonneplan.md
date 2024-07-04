@@ -1,6 +1,6 @@
 To use the [Zonneplan](https://github.com/fsaris/home-assistant-zonneplan-one)  integration, the following template sensor can be used to create the price input. 
 
-```
+```yaml
 template:
   - sensor:
       - name: "Zonneplan template price sensor"
@@ -26,4 +26,5 @@ template:
             {%- for i in forecast | default([], true) if as_local(as_datetime(i[time_key])).date() == (now()+timedelta(days=1)).date() %}
               {%- set ns.data = ns.data + [dict(time= as_local(as_datetime(i[time_key])).isoformat(), price = i[price_key] / 10000000 )] %}
             {%- endfor %}
-            {{ ns.data }}```
+            {{ ns.data }}
+```
