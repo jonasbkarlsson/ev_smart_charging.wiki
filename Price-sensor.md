@@ -2,7 +2,7 @@ Definition of Price sensor
 
 In addition to supporting the price integration [Nordpool](https://github.com/custom-components/nordpool), [Energi Data Service](https://github.com/MTrab/energidataservice) and [Entso-e](https://github.com/JaccoR/hass-entso-e), the integration can also read price information from a template sensor or any integration providing a sensor corresponding to the following format.
 
-```
+```yaml
 template:
   - sensor:
       - name: "my_price_sensor"
