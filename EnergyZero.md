@@ -1,5 +1,7 @@
 To use the [EnergyZero](https://www.home-assistant.io/integrations/energyzero)  integration, the following template sensor can be used to create the price input. 
 
+WARNING: This template sensor has not yet been tested. Please report success or issues [here](https://github.com/jonasbkarlsson/ev_smart_charging/issues/260).
+
 ```yaml
 template:
   - sensor:
