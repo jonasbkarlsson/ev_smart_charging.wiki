@@ -42,7 +42,7 @@ template:
             ]
 ```
 
-`state` shall be a `float `object.
+`state` shall be the current price and be a `float `object.
 
 `prices_today` shall be an `array` of `time/price dictionary`. If there is no valid prices today, it shall be an empty array `[]` or `None` . An array with 12 or fewer elements is considered to be invalid. The elements in the array shall be sorted by time, with the earliest element first, and only include prices for today.
 
