@@ -8,7 +8,6 @@ template:
       unique_id: energi_data_service_template_price_sensor
       unit_of_measurement: DKK/kWh
       availability: "{{ 'sensor.energi_data_service' | has_value }}"
-      state: "{{ states('sensor.energi_data_service') }}"      
       attributes:
         prices_today: > #"{{ state_attr('sensor.energi_data_service', 'raw_today') }}"
                 {%- set forecast_data = state_attr('sensor.energi_data_service', 'raw_today') %}
