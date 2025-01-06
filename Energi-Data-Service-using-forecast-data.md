@@ -3,9 +3,12 @@ To use the forecast data from the [Energi Data Service](https://github.com/MTrab
 ```yaml
 template:
   - sensor:
-    - name: "Tilpasset Energi Data"
+    - name: "Customized Energi Data Service"
       state: "{{ states('sensor.energi_data_service') }}"
-      unit_of_measurement: DKK/kWh      
+      unique_id: energi_data_service_template_price_sensor
+      unit_of_measurement: DKK/kWh
+      availability: "{{ 'sensor.energi_data_service' | has_value }}"
+      state: "{{ states('sensor.energi_data_service') }}"      
       attributes:
         prices_today: > #"{{ state_attr('sensor.energi_data_service', 'raw_today') }}"
                 {%- set forecast_data = state_attr('sensor.energi_data_service', 'raw_today') %}
