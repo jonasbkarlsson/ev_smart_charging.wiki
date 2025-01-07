@@ -1,6 +1,4 @@
-Definition of Price sensor
-
-In addition to supporting the price integration [Nordpool](https://github.com/custom-components/nordpool), [Energi Data Service](https://github.com/MTrab/energidataservice) and [Entso-e](https://github.com/JaccoR/hass-entso-e), the integration can also read price information from a template sensor or any integration providing a sensor corresponding to the following format.
+# Definition of Price sensor
 
 ```yaml
 template:
@@ -50,10 +48,10 @@ template:
 
 The last element in the `prices_today` array shall have a time that is earlier than the time of the first element in the `prices_tomorrow` array.
 
-The `time` element in the `time/price dictionary` shall be a `str` object, and shall represent the local time and include time zone information.
+The `time` element in the `time/price dictionary` shall be a `str` object using the ISO 8601 format or a `datetime` object, and shall represent the local time and include time zone information.
 
 The `price` element in the `time/price dictionary` shall be a `float` object.
 
-The current version of this integration only supports one price value per hour. Future versions will also support one price value per 15 minutes.
+NOTE: For a template sensor, it seems not possible to create `datetime` objects for the `time` element. For a price sensor provided by an integration, it is recommended to use a `datetime` objects for the `time` element.
 
 Also, it is highly recommented to set the configuration variables `unique_id`, `unit_of_measurement`, `availability`, see [this example](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EPEX-Spot-price-template-sensor).
