@@ -8,5 +8,6 @@
     * [EnergyZero](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EnergyZero)
     * [EPEX Spot](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EPEX-Spot-price-template-sensor)
     * [Nordpool (HACS)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool)
+    * [Nordpool (Home Assistant)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool-(Home-Assistant))
     * [Zonneplan](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Zonneplan)
 
