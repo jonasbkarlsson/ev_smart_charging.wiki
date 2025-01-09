@@ -10,7 +10,7 @@ If the price should be in cents, replace the `/1000` with `/10` in three places.
 template:
   - trigger:
       - trigger: time_pattern
-        hours: /1
+        hours: "/1"
       - trigger: homeassistant
         event: start
     action:
