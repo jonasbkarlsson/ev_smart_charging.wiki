@@ -7,6 +7,6 @@
     * [Energi Data Service using forecast data](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Energi-Data-Service-using-forecast-data)
     * [EnergyZero](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EnergyZero)
     * [EPEX Spot](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EPEX-Spot-price-template-sensor)
-    * [Nordpool](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool)
+    * [Nordpool (HACS)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool)
     * [Zonneplan](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Zonneplan)
 
