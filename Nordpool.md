@@ -1,4 +1,4 @@
-The HACS [Nordpool](https://github.com/mampfes/ha_epex_spot) integration is nativly supported by this integration, so there is no need to use a template sensor. However, the following template sensor can be used to create the price input for an integration with the same output format as Nordpool. 
+The [Nordpool](https://github.com/mampfes/ha_epex_spot) integration is nativly supported by this integration, so there is no need to use a template sensor. However, the following template sensor can be used to create the price input for an integration with the same output format as Nordpool. 
 
 ```yaml
 template:
