@@ -1,4 +1,4 @@
-To use the Home Assistant built-in [Nordpool](https://www.home-assistant.io/integrations/nordpool) integration, as of Home Assistant 2025.1, the following template sensor can be used to create the price input. 
+To use the Home Assistant built-in [Nordpool](https://www.home-assistant.io/integrations/nordpool) integration, **THE PLAN IS** for the following sensor template to work. **HOWEVER**, as of **Home Assistant 2025.1.1 IT DOES NOT WORK**.
 
 Replace the value for `config_entry` with your config entry id. To find the config entry id, go to Developer Tools->Actions. Select the action "Nord Pool: Get prices for date". If in UI MODE, click on "GO TO YAML MODE", and your config entry id will be shown.
 
