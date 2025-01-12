@@ -46,16 +46,20 @@ template:
               {{ ns.data }}
             {% endif %}
           prices_tomorrow: >
-            {% if not tomorrow_prices %}
+            {% if tomorrow_prices is not defined %}
               []
             {% else %}
-              {%- set forecast = tomorrow_prices[tomorrow_prices.keys()| list | first] %}
-              {%- set time_key = 'start' %}
-              {%- set price_key = 'price' %}
-              {%- set ns = namespace(data=[]) %}
-              {%- for i in forecast | default([], true) if as_local(as_datetime(i[time_key])).date() == (now()+timedelta(days=1)).date() %}
-                {%- set ns.data = ns.data + [dict(time= as_local(as_datetime(i[time_key])).isoformat(), price = i[price_key]/1000 )] %}
-              {%- endfor %}
-              {{ ns.data }}
+              {% if not tomorrow_prices %}
+                []
+              {% else %}
+                {%- set forecast = tomorrow_prices[tomorrow_prices.keys()| list | first] %}
+                {%- set time_key = 'start' %}
+                {%- set price_key = 'price' %}
+                {%- set ns = namespace(data=[]) %}
+                {%- for i in forecast | default([], true) if as_local(as_datetime(i[time_key])).date() == (now()+timedelta(days=1)).date() %}
+                  {%- set ns.data = ns.data + [dict(time= as_local(as_datetime(i[time_key])).isoformat(), price = i[price_key]/1000 )] %}
+                {%- endfor %}
+                {{ ns.data }}
+              {% endif %}
             {% endif %}
 ```
