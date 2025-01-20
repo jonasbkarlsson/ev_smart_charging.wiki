@@ -4,7 +4,7 @@
     * [Easee](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Easee)
     * [Go-E Gemini](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Go%E2%80%90E-Gemini)
   * [Supported price sensors](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Supported-price-sensors)
-  * [Price sensor](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Price-sensor)
+    * [Definition of Generic price sensor](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Price-sensor)
     * [Energi Data Service using forecast data](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Energi-Data-Service-using-forecast-data)
     * [EnergyZero](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EnergyZero)
     * [EPEX Spot](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EPEX-Spot-price-template-sensor)
