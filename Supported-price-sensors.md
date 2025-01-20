@@ -18,4 +18,4 @@ This can either be the case when the price information is provided as an action,
 
 Or the price information might be provided in an unusual way such as [when using forecast data with Energy Data Service](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Energi-Data-Service-using-forecast-data).
 
-When creating a template sensor, it's recommended to design the template so that the output follows the [Generic price data format](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Price-sensor).
+When creating a template sensor, it's recommended to design the template so that the output follows the [Generic price format](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Price-sensor).
