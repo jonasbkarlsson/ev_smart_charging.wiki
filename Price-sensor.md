@@ -1,4 +1,4 @@
-# Definition of Price sensor
+# Definition of Generic price sensor
 
 ```yaml
 template:
