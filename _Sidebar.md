@@ -13,4 +13,5 @@
       * [Nordpool (Home Assistant)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool-(Home-Assistant))
       * [Stromligning](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Stromligning)
       * [Zonneplan](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Zonneplan)
+      * [High/low fixed price](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/High-low-fixed-price-levels)
 
