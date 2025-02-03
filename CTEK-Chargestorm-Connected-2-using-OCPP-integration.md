@@ -64,6 +64,11 @@ action:
         data: {}
         target:
           entity_id: switch.ev_smart_charging_ev_connected
+      - service: number.set_value
+        data:
+          value: "0"
+        target:
+          entity_id: number.XXXXXX_maximum_current
       - service: switch.turn_on
         data: {}
         target:
