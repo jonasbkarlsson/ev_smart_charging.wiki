@@ -9,6 +9,7 @@
       * [Energi Data Service using forecast data](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Energi-Data-Service-using-forecast-data)
       * [EnergyZero](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EnergyZero)
       * [EPEX Spot](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/EPEX-Spot-price-template-sensor)
+      * [Frank Energy](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Frank-Energie)
       * [Nordpool (HACS)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool)
       * [Nordpool (Home Assistant)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool-(Home-Assistant))
       * [Stromligning](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Stromligning)
