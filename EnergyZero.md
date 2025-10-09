@@ -10,7 +10,7 @@ Replace the value for `unique_id` with your unique_id. Either any previously unu
 template:
   - trigger:
       - platform: time_pattern
-        hours: "/1"
+        minutes: "/15"
       - platform: homeassistant
         event: start
     action:
