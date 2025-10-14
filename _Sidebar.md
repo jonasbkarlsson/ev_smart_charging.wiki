@@ -12,6 +12,7 @@
       * [Frank Energy](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Frank-Energie)
       * [Nordpool (HACS)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool)
       * [Nordpool (Home Assistant)](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Nordpool-(Home-Assistant))
+      * [Octopus Agile](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Octopus-Agile)
       * [Stromligning](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Stromligning)
       * [Zonneplan](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/Zonneplan)
       * [High/low fixed price](https://github.com/jonasbkarlsson/ev_smart_charging/wiki/High-low-fixed-price-levels)
